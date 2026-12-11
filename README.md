@@ -1,31 +1,48 @@
-## 🫠 Hi, I'm Yejune Ko
+<h2 align="center">🫠 Hi, I'm Yejune Ko (고예준)</h2>
 
-<!--
-**KoYejune0302/KoYejune0302** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>KAIST School of Computing · BoB 13th Best 10 · <a href="https://yamong.io">Yamong Security</a></b>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/yejune-ko-7b4a01342/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://yamong.io"><img src="https://img.shields.io/badge/yamong.io-1A1B27?style=flat-square&logo=safari&logoColor=white" alt="Yamong Security"/></a>
+  <a href="https://github.com/yamongsecurity"><img src="https://img.shields.io/badge/yamongsecurity-181717?style=flat-square&logo=github&logoColor=white" alt="Yamong Security GitHub"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
 
-<!--
-[![GitHub Streak](https://streak-stats.demolab.com?user=KoYejune0302&theme=tokyonight)](https://git.io/streak-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KoYejune0302&theme=omni&background=000000)](https://github.com/anuraghazra/github-readme-stats)
--->
+### 👋 About Me
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KoYejune0302&layout=donut&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true" width="38%"/>
-</a>    
-<a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=KoYejune0302&show_icons=true&theme=material-palenight&hide_border=true&bg_color=20232a&icon_color=58A6FF&text_color=fff&title_color=58A6FF&count_private=true&hide_rank=false&rank_icon=github&include_all_commits=true" width="56%"/>
-</a>
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=KoYejune0302&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=58A6FF" width=94%/>
-</a>
+- 🏢 Currently at **[Yamong Security](https://yamong.io)**
+- 🎓 B.S. in Computer Science, **KAIST** School of Computing (2022 – present)
+- 🛡️ **BoB 13th** Security Product Development track — built **YAMONG**, an eBPF-based CWPP for real-time threat detection across containers and VMs
+- 🔬 Interested in **eBPF**, **LSM**, Linux kernel and container security
+- 🧑‍💻 [SPARCS](https://github.com/sparcs-kaist) · GoN @ KAIST
+
+### 🏆 Honors & Awards
+
+| Date | Award | Issuer |
+| :--: | :-- | :-- |
+| 2025.03 | **BoB 13th Best 10**, Minister of Science and ICT Award | Ministry of Science and ICT, Korea |
+| 2024.12 | **Outstanding Paper Award**, KSC 2024 (first author)<br/><sub>Monitoring and controlling intra-container activity with LSM and eBPF in multi-container environments</sub> | KIISE |
+| 2022.10 | **Presidential Science Scholarship** | Korea Student Aid Foundation |
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,vue,html,linux,docker,bash,git&theme=dark" alt="Tech Stack"/>
+</p>
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KoYejune0302&theme=tokyonight" width="98%" alt="Profile Details"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=KoYejune0302&theme=tokyonight" width="49%" alt="Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KoYejune0302&theme=tokyonight" width="49%" alt="Top Languages by Commit"/>
+</p>
+<p align="center">
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=KoYejune0302&theme=tokyonight&hide_border=true" width="98%" alt="GitHub Streak"/></a>
+</p>
