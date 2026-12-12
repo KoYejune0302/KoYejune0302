@@ -16,9 +16,10 @@
 
 - 🏢 Currently at **[Yamong Security](https://yamong.io)**
 - 🎓 B.S. in Computer Science, **KAIST** School of Computing (2022 – present)
-- 🛡️ **BoB 13th** Security Product Development track — built **[YAMONG_1337](https://github.com/bob-yamong)**, an eBPF-based CWPP for real-time threat detection across containers and VMs
-- 🔬 Interested in **AI Agent**, **eBPF**, **Security Platform**
+- 🛡️ **BoB 13th (2024)** Security Product Development track — built **[YAMONG_1337](https://github.com/bob-yamong)**, an eBPF-based CWPP for real-time threat detection across containers and VMs
+- 🔬 Interested in **AI Agent**, **eBPF**, **Security Platform**, **Information Security**
 - 🧑‍💻 [SPARCS](https://github.com/sparcs-kaist) · GoN @ KAIST
+- 🪖 Mandatory military service, **ROKAF** (May 2025 – present)
 
 ### 🏆 Honors & Awards
 
